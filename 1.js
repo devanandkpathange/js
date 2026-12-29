@@ -1,0 +1,11 @@
+let a =15;
+let b=4;
+console.log(a+b);
+console.log(a-b);
+console.log(a*b);
+console.log(a/b);
+console.log(a%b);
+a=a^b;
+b=a^b;
+a=a^b;
+console.log(`${a} and ${b}`);
